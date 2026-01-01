@@ -1,0 +1,43 @@
+# Dependencies
+node_modules/
+
+# Downloaded memories and output files
+Memories/
+SnapchatMemories/
+*.jpg
+*.mp4
+*.jpeg
+*.png
+*.mov
+*.avi
+
+# Metadata and failure logs (contain URLs and location data)
+metadata.json
+failures.json
+
+# Snapchat export data (contains personal information)
+mydata*/
+*.html
+memories_history.html
+
+# OS files
+.DS_Store
+._*
+Thumbs.db
+desktop.ini
+
+# Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+
+# Environment variables
+.env
+.env.local
+.env.*.local
